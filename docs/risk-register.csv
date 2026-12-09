@@ -1,0 +1,8 @@
+id,sanitized_area,presentation_likelihood,presentation_impact,presentation_rating,report_matrix_rating,recommended_action
+R-01,Identity governance,Low,High,Moderate,High,Individual accounts and offboarding
+R-02,Authentication,Medium,High,High,Moderate,Strong authentication
+R-03,Data resilience,Medium,High,High,High,Backup and restore tests
+R-04,Wireless governance,High,Low,Moderate,Moderate,Review guest access controls
+R-05,Physical resilience,Medium,High,High,Moderate,Protect equipment and cabling
+R-06,Incident preparedness,Medium,High,High,Not rated in matrix,Document response plan
+R-07,Payment security,Low,High,Moderate,Not rated in matrix,Review applicable PCI obligations

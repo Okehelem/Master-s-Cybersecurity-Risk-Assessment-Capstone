@@ -1,0 +1,8 @@
+risk_id,proposed_action,suggested_owner,proposed_window,closure_evidence,status
+R-01,Individual accounts and offboarding,Business owner / IT support,31–60 days,Documented implementation and validation,Proposed; not verified
+R-02,Strong authentication,Business owner / IT support,0–30 days,Documented implementation and validation,Proposed; not verified
+R-03,Backup and restore tests,Business owner / IT support,0–30 days,Documented implementation and validation,Proposed; not verified
+R-04,Review guest access controls,Business owner / IT support,31–60 days,Documented implementation and validation,Proposed; not verified
+R-05,Protect equipment and cabling,Business owner / IT support,0–30 days,Documented implementation and validation,Proposed; not verified
+R-06,Document response plan,Business owner / IT support,0–30 days,Documented implementation and validation,Proposed; not verified
+R-07,Review applicable PCI obligations,Business owner / IT support,31–60 days,Documented implementation and validation,Proposed; not verified

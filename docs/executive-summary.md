@@ -1,0 +1,2 @@
+# Executive summary
+The team identified opportunities to strengthen identity governance, infrastructure resilience, data protection and incident preparedness. Recommendations included individual accounts, stronger authentication, access removal, tested backups, protected equipment and documented response procedures. The presentation recorded seven risks: four high and three moderate. The report used a different five-row risk matrix; see rating notes. This is a historical academic assessment, not a statement of current client security.

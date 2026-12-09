@@ -1,0 +1,10 @@
+control,name,proposed_validation,assurance
+AC-2,Account Management,Review individual accounts and lifecycle,Listed in academic report; no independent validation claimed
+AC-3,Access Enforcement,Review authorization boundaries,Listed in academic report; no independent validation claimed
+AC-6,Least Privilege,Review role permissions,Listed in academic report; no independent validation claimed
+AC-7,Unsuccessful Logon Attempts,Verify lockout settings,Listed in academic report; no independent validation claimed
+AC-17,Remote Access,Review remote access policy,Listed in academic report; no independent validation claimed
+PE-2,Physical Access Authorizations,Review authorized access,Listed in academic report; no independent validation claimed
+PE-3,Physical Access Control,Inspect physical safeguards,Listed in academic report; no independent validation claimed
+PE-6,Monitoring Physical Access,Review monitoring and retention,Listed in academic report; no independent validation claimed
+PE-9,Power Equipment and Cabling Protection,Inspect power and cabling,Listed in academic report; no independent validation claimed

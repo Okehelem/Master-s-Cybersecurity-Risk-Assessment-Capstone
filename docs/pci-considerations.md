@@ -1,0 +1,2 @@
+# Payment security considerations
+The academic report considers PCI DSS v4.0 in relation to payment operations. Review scope, provider responsibilities, secure configurations, access governance, patching and incident response. Confirm applicable requirements with the payment provider/acquirer; this is not a ROC or attestation. The separately supplied 2018 v3.2.1 ROC template is historical reference only. A future portfolio extension may use v4.0.1 after reviewing the applicable standard.
